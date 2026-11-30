@@ -24,7 +24,7 @@
 
 Faço o técnico em Desenvolvimento de Sistemas no Senac de Taboão da Serra e termino em abril de 2027. Gosto de pegar um projeto do começo, desenhar a tela no Figma, programar e colocar no ar. Já fiz isso com site, app de celular e API.
 
-Também gosto de segurança. Faço o Google Cybersecurity Certificate e treino no TryHackMe e no PortSwigger Web Security Academy.
+Também gosto de segurança.
 
 Estou atrás da minha primeira oportunidade na área de desenvolvimento, seja como Jovem Aprendiz, estágio ou outra vaga de entrada.
 
