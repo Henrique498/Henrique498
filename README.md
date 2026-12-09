@@ -83,8 +83,8 @@ Aplicativo de proteção infantil que identifica riscos em conversas (aliciament
 ## Atividade no GitHub
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Henrique498&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=1E9BF0" alt="Sequência de commits no GitHub" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Henrique498&layout=compact&custom_title=Linguagens%20mais%20usadas&hide=CMake,Swift,Kotlin,Ruby,Objective-C&bg_color=0B1220&title_color=1E9BF0&text_color=E2E8F0&icon_color=38BDF8&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="175" src="https://streak-stats.demolab.com?user=Henrique498&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=1E9BF0" alt="Sequência de commits no GitHub" />
+  <img height="175" src="./github-metrics.svg" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
