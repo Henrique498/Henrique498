@@ -1,14 +1,10 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,40:1E3A8A,75:2563EB,100:38BDF8&height=230&section=header&text=Henrique%20Silva&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Desenvolvimento%20de%20Sistemas&descSize=20&descAlignY=58&descColor=E2E8F0" alt="Henrique Silva" />
-</p>
-
-<p align="center">
-  <img src="./greninja-ataque.gif" width="320" alt="Shiny Greninja atacando" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,40:1E3A8A,75:2563EB,100:38BDF8&height=210&section=header&text=Henrique%20Silva&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Desenvolvimento%20de%20Sistemas&descSize=20&descAlignY=60&descColor=E2E8F0" alt="Henrique Silva" />
 </p>
 
 <p align="center">
   <a href="https://henrique498-dev.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Oi%2C+eu+sou+o+Henrique;Estudo+Desenvolvimento+de+Sistemas;Python%2C+React+e+Flutter;Buscando+minha+primeira+vaga+na+%C3%A1rea" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Oi%2C+eu+sou+o+Henrique;Desenvolvimento+de+Sistemas+%40+Senac;Python%2C+React%2C+TypeScript+e+Flutter;Em+busca+da+primeira+oportunidade+dev" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,30 +18,28 @@
 
 ## Sobre mim
 
-Faço o técnico em Desenvolvimento de Sistemas no Senac de Taboão da Serra e termino em abril de 2027. Gosto de pegar um projeto do começo, desenhar a tela no Figma, programar e colocar no ar. Já fiz isso com site, app de celular e API.
+Estudante do curso técnico em **Desenvolvimento de Sistemas** no Senac Taboão da Serra (conclusão em abril/2027). Gosto de atuar de ponta a ponta: prototipar no Figma, desenvolver a aplicação e colocar em produção — com experiência prática em sites, apps mobile e APIs.
 
-Estou atrás da minha primeira oportunidade na área de desenvolvimento, seja como Jovem Aprendiz, estágio ou outra vaga de entrada.
+Busco minha **primeira oportunidade na área de desenvolvimento** (Estágio, Jovem Aprendiz ou Júnior).
 
 ---
 
-## Projeto principal
+## Projeto em destaque
 
-### [GuardianNet](https://github.com/Henrique498/GuardianNet_App)
-Semifinalista do Empreenda Senac, 19ª edição.
+### [GuardianNet](https://github.com/Henrique498/GuardianNet_App) — *Semifinalista Empreenda Senac (19ª edição)*
 
-A ideia: como saber se uma criança está falando com alguém perigoso sem ler tudo o que ela escreve? O GuardianNet analisa as mensagens e avisa os responsáveis quando aparece algo como aliciamento, bullying ou ameaça. Cada mensagem recebe um nível: seguro, atenção ou perigo.
+Aplicativo de proteção infantil que identifica riscos em conversas (aliciamento, bullying e ameaças) sem expor toda a privacidade da criança, classificando mensagens em **seguro**, **atenção** ou **perigo** e notificando os responsáveis.
 
-A análise junta uma lista de palavras-chave em português com um modelo Naive Bayes (biblioteca River) treinado no corpus PAN12. A criança entra no app com um código de 6 dígitos, sem precisar de e-mail nem senha.
-
-Ainda é um MVP. Login, planos, pareamento e a análise por IA já funcionam. Os contatos e alertas dentro do app ainda usam dados de exemplo, e a leitura automática das mensagens no Android é a próxima etapa.
+* **Como funciona:** Combina filtragem por palavras-chave em português com um modelo **Naive Bayes** (biblioteca River) treinado no dataset PAN12. O pareamento da criança é feito via código de 6 dígitos, sem exigir e-mail ou senha.
+* **Status atual (MVP):** Autenticação, planos, pareamento e motor de classificação por IA funcionais. Próximo passo: captura automática de notificações/mensagens no Android.
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/guardiannet/login.jpg" height="360" alt="Tela de login do GuardianNet"><br><sub>Login</sub></td>
-    <td align="center"><img src="assets/guardiannet/alertas.jpg" height="360" alt="Central de alertas"><br><sub>Alertas</sub></td>
-    <td align="center"><img src="assets/guardiannet/teste-ia.jpg" height="360" alt="Laboratório de IA"><br><sub>Teste da IA</sub></td>
-    <td align="center"><img src="assets/guardiannet/contatos.jpg" height="360" alt="Contatos confiáveis"><br><sub>Contatos</sub></td>
-    <td align="center"><img src="assets/guardiannet/parear.jpg" height="360" alt="Parear dispositivo da criança"><br><sub>Parear celular</sub></td>
+    <td align="center"><img src="assets/guardiannet/login.jpg" width="155" alt="Tela de login do GuardianNet"><br><sub>Login</sub></td>
+    <td align="center"><img src="assets/guardiannet/alertas.jpg" width="155" alt="Central de alertas"><br><sub>Alertas</sub></td>
+    <td align="center"><img src="assets/guardiannet/teste-ia.jpg" width="155" alt="Laboratório de IA"><br><sub>Teste da IA</sub></td>
+    <td align="center"><img src="assets/guardiannet/contatos.jpg" width="155" alt="Contatos confiáveis"><br><sub>Contatos</sub></td>
+    <td align="center"><img src="assets/guardiannet/parear.jpg" width="155" alt="Parear dispositivo da criança"><br><sub>Parear celular</sub></td>
   </tr>
 </table>
 
@@ -62,19 +56,15 @@ Ainda é um MVP. Login, planos, pareamento e a análise por IA já funcionam. Os
 
 ## Outros projetos
 
-| Projeto | O que é | Feito com |
+| Projeto | O que faz | Stack |
 | --- | --- | --- |
-| [Portfólio](https://github.com/Henrique498/portfolio) ([ver online](https://henrique498-dev.vercel.app/)) | Meu site, sem framework nenhum, com animações de scroll | HTML, CSS, JavaScript |
-| [HeliosFit](https://github.com/Henrique498/app_helios2) | App de academia com login, planos e pagamento | React Native, Expo, TypeScript |
-| [Desktop](https://github.com/Henrique498/Desktop) | Painel que mostra os sensores de um ESP32 em tempo real | Python, PyQt5, MQTT, Firebase |
-| [SitePI](https://github.com/Henrique498/sitePI) ([ver online](https://site-pi-iota.vercel.app)) | Site do projeto integrador do Senac | HTML, CSS, JavaScript |
-| [PetConnectta](https://github.com/Henrique498/PetConnectta) | Aplicação web | TypeScript |
-| [siteMedico](https://github.com/Henrique498/siteMedico) | Site sobre o Protocolo de Manchester | HTML, CSS |
-| [belenuti_veganus](https://github.com/Henrique498/belenuti_veganus) | Protótipo de loja de produtos veganos | C++ |
-
----
-
-
+| [Portfólio](https://github.com/Henrique498/portfolio) ([online](https://henrique498-dev.vercel.app/)) | Site pessoal desenvolvido do zero sem frameworks, com animações de scroll | HTML, CSS, JavaScript |
+| [HeliosFit](https://github.com/Henrique498/app_helios2) | App mobile para academia com autenticação, gestão de planos e pagamentos | React Native, Expo, TypeScript |
+| [Monitor IoT (ESP32)](https://github.com/Henrique498/Desktop) | Dashboard desktop para leitura de sensores em tempo real via mensageria | Python, PyQt5, MQTT, Firebase |
+| [SitePI](https://github.com/Henrique498/sitePI) ([online](https://site-pi-iota.vercel.app)) | Aplicação web do Projeto Integrador desenvolvida no Senac | HTML, CSS, JavaScript |
+| [PetConnectta](https://github.com/Henrique498/PetConnectta) | Aplicação web *(adicione aqui o objetivo em 1 frase)* | TypeScript |
+| [Site Médico](https://github.com/Henrique498/siteMedico) | Página informativa sobre triagem pelo Protocolo de Manchester | HTML, CSS |
+| [Belenuti Veganus](https://github.com/Henrique498/belenuti_veganus) | Sistema em console de loja de produtos veganos (lógica e estruturas de dados) | C++ |
 
 ---
 
@@ -90,6 +80,5 @@ Ainda é um MVP. Login, planos, pareamento e a análise por IA já funcionam. Os
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/658.gif" width="160" alt="Shiny Greninja" />
+  <img src="./greninja-ataque.gif" width="220" alt="Shiny Greninja atacando" />
 </p>
-
