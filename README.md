@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="./greninja-ataque.gif" width="300" alt="Shiny Greninja atacando" />
+</p>
+
+<p align="center">
   <a href="https://henrique498-dev.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Oi%2C+eu+sou+o+Henrique;Desenvolvimento+de+Sistemas+%40+Senac;Python%2C+React%2C+TypeScript+e+Flutter;Em+busca+da+primeira+oportunidade+dev" alt="Typing SVG" />
   </a>
@@ -20,7 +24,15 @@
 
 Estudante do curso técnico em **Desenvolvimento de Sistemas** no Senac Taboão da Serra (conclusão em abril/2027). Gosto de atuar de ponta a ponta: prototipar no Figma, desenvolver a aplicação e colocar em produção — com experiência prática em sites, apps mobile e APIs.
 
-Busco minha **primeira oportunidade na área de desenvolvimento** (Estágio, Jovem Aprendiz ou Júnior).
+Busco minha **primeira oportunidade na área de desenvolvimento** (Jovem Aprendiz, Estágio ou Júnior).
+
+---
+
+## Tecnologias e Ferramentas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,flutter,html,css,tailwind,fastapi,flask,django,postgres,firebase,supabase,git,figma&perline=8" alt="Tecnologias e ferramentas que utilizo" />
+</p>
 
 ---
 
@@ -31,7 +43,7 @@ Busco minha **primeira oportunidade na área de desenvolvimento** (Estágio, Jov
 Aplicativo de proteção infantil que identifica riscos em conversas (aliciamento, bullying e ameaças) sem expor toda a privacidade da criança, classificando mensagens em **seguro**, **atenção** ou **perigo** e notificando os responsáveis.
 
 * **Como funciona:** Combina filtragem por palavras-chave em português com um modelo **Naive Bayes** (biblioteca River) treinado no dataset PAN12. O pareamento da criança é feito via código de 6 dígitos, sem exigir e-mail ou senha.
-* **Status atual (MVP):** Autenticação, planos, pareamento e motor de classificação por IA funcionais. Próximo passo: captura automática de notificações/mensagens no Android.
+* **Status atual (MVP):** Autenticação, planos, pareamento e motor de classificação por IA funcionais. Os contatos e alertas internos usam dados de exemplo, e a leitura automática de notificações/mensagens no Android é a próxima etapa.
 
 <table align="center">
   <tr>
@@ -44,12 +56,12 @@ Aplicativo de proteção infantil que identifica riscos em conversas (aliciament
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" alt="Render">
 </p>
 
 ---
@@ -62,7 +74,7 @@ Aplicativo de proteção infantil que identifica riscos em conversas (aliciament
 | [HeliosFit](https://github.com/Henrique498/app_helios2) | App mobile para academia com autenticação, gestão de planos e pagamentos | React Native, Expo, TypeScript |
 | [Monitor IoT (ESP32)](https://github.com/Henrique498/Desktop) | Dashboard desktop para leitura de sensores em tempo real via mensageria | Python, PyQt5, MQTT, Firebase |
 | [SitePI](https://github.com/Henrique498/sitePI) ([online](https://site-pi-iota.vercel.app)) | Aplicação web do Projeto Integrador desenvolvida no Senac | HTML, CSS, JavaScript |
-| [PetConnectta](https://github.com/Henrique498/PetConnectta) | Aplicação web *(adicione aqui o objetivo em 1 frase)* | TypeScript |
+| [PetConnectta](https://github.com/Henrique498/PetConnectta) | Aplicação web para conexão e cuidado com pets | TypeScript |
 | [Site Médico](https://github.com/Henrique498/siteMedico) | Página informativa sobre triagem pelo Protocolo de Manchester | HTML, CSS |
 | [Belenuti Veganus](https://github.com/Henrique498/belenuti_veganus) | Sistema em console de loja de produtos veganos (lógica e estruturas de dados) | C++ |
 
@@ -71,8 +83,8 @@ Aplicativo de proteção infantil que identifica riscos em conversas (aliciament
 ## Atividade no GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Henrique498&show_icons=true&custom_title=Meu%20GitHub&bg_color=0B1220&title_color=1E9BF0&text_color=E2E8F0&icon_color=38BDF8&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henrique498&layout=compact&custom_title=Linguagens%20que%20mais%20uso&hide=CMake,Swift,Kotlin,Ruby,Objective-C&bg_color=0B1220&title_color=1E9BF0&text_color=E2E8F0&icon_color=38BDF8&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Henrique498&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=1E9BF0" alt="Sequência de commits no GitHub" />
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Henrique498&layout=compact&custom_title=Linguagens%20mais%20usadas&hide=CMake,Swift,Kotlin,Ruby,Objective-C&bg_color=0B1220&title_color=1E9BF0&text_color=E2E8F0&icon_color=38BDF8&hide_border=true" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
@@ -80,5 +92,5 @@ Aplicativo de proteção infantil que identifica riscos em conversas (aliciament
 </p>
 
 <p align="center">
-  <img src="./greninja-ataque.gif" width="220" alt="Shiny Greninja atacando" />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/658.gif" width="160" alt="Shiny Greninja" />
 </p>
